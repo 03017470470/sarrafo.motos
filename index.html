@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarrafo Motos · Oficina de motos em Gravataí - RS</title>
+<meta name="description" content="Oficina de motos em Gravataí há 22 anos. Revisão, troca de óleo, freios, elétrica e suspensão para todas as marcas, de 50 a 1300cc e quadriciclos. Chame no WhatsApp.">
+<meta name="theme-color" content="#0B0B0C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sarrafo Motos · Oficina de motos em Gravataí">
+<meta property="og:description" content="Cuidado que te leva mais longe. Revisão, óleo, freios, elétrica e suspensão para todas as marcas.">
+<meta property="og:image" content="img/pista-kawasaki.webp">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0C'/%3E%3Cpath d='M4 4h6v6H4zM16 4h6v6h-6zM10 10h6v6h-6zM22 10h6v6h-6zM4 16h6v6H4zM16 16h6v6h-6zM10 22h6v6h-6zM22 22h6v6h-6z' fill='%23E10A17'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pista-kawasaki.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MotorcycleRepair",
+  "name": "Sarrafo Motos",
+  "image": "img/pista-kawasaki.webp",
+  "telephone": "+55 51 99526-2950",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Coelho de Souza, 637 - Monte Belo",
+    "addressLocality": "Gravataí",
+    "addressRegion": "RS",
+    "postalCode": "94055-270",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:30",
+    "closes": "18:30"
+  }],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "54"},
+  "sameAs": ["https://www.instagram.com/sarrafomotos/", "https://www.facebook.com/sarrafo.motos/"]
+}
+</script>
+
+<style>
+/* =====================================================
+   SARRAFO MOTOS · LANDING PAGE
+   Mobile first. Pontos de quebra: 720px e 1080px.
+   ===================================================== */
+:root{
+  --preto-900:#0B0B0C; --preto-800:#141416; --preto-700:#1C1D20;
+  --cinza-600:#2C2E33; --cinza-500:#5A5D63; --cinza-400:#8E9198; --cinza-200:#D4D6DA; --cinza-050:#F4F4F5;
+  --branco:#FAFAFA;
+  --vermelho-500:#E10A17; --vermelho-600:#B8070F;
+  --fonte:'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --expandida:125%; --condensada:75%;
+  --lado:20px;
+  --topo:68px;
+  --barra:0px;
+}
+@media (min-width:720px){ :root{ --lado:40px; --topo:88px; } }
+@media (min-width:1080px){ :root{ --lado:80px; --topo:104px; } }
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--topo);-webkit-text-size-adjust:100%}
+body{background:var(--preto-900);color:var(--branco);font-family:var(--fonte);font-size:16px;line-height:1.6;letter-spacing:.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:var(--barra)}
+img{display:block;max-width:100%}
+a{color:inherit}
+@media (min-width:720px){ body{font-size:17px} }
+
+/* ---------- Tipografia ---------- */
+.display{font-stretch:var(--expandida);font-weight:800;line-height:1;letter-spacing:-.015em}
+.t1{font-size:clamp(40px,10.5vw,88px)}
+.t2{font-size:clamp(30px,7.4vw,54px)}
+.rotulo{font-stretch:var(--condensada);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+@media (min-width:720px){ .rotulo{font-size:14px} }
+.vermelho{color:var(--vermelho-500)}
+
+/* ---------- Ícones (máscara: herdam a cor do texto) ---------- */
+.ico{display:inline-block;width:18px;height:18px;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ico-wa{--i:url(img/icones/whatsapp.svg)}
+.ico-ig{--i:url(img/icones/instagram.svg)}
+.ico-fb{--i:url(img/icones/facebook.svg)}
+.ico-svg{width:18px;height:18px;flex:none}
+
+/* ---------- Botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:1px solid transparent;border-radius:2px;font-family:var(--fonte);font-stretch:var(--condensada);font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s;-webkit-tap-highlight-color:transparent}
+.btn-pri{background:var(--vermelho-500);color:#fff}
+.btn-pri:hover{background:var(--vermelho-600)}
+.btn-sec{border-color:rgba(250,250,250,.55);color:var(--branco)}
+.btn-sec:hover{border-color:var(--branco);background:rgba(250,250,250,.06)}
+.btn-esc{border-color:var(--preto-900);color:var(--preto-900)}
+.btn-esc:hover{background:var(--preto-900);color:var(--branco)}
+.link-seta{display:inline-flex;align-items:center;gap:10px;font-stretch:var(--condensada);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--vermelho-500);padding-bottom:6px}
+.acoes{display:flex;flex-direction:column;gap:12px}
+.acoes .btn{width:100%}
+@media (min-width:720px){ .acoes{flex-direction:row;align-items:center;gap:16px} .acoes .btn{width:auto} }
+:focus-visible{outline:2px solid var(--vermelho-500);outline-offset:3px}
+
+/* ---------- Cabeçalho ---------- */
+.cab{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--topo);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--lado);border-bottom:1px solid rgba(250,250,250,.12);transition:background .25s,backdrop-filter .25s}
+.aberto .cab{background:var(--preto-900)}
+.cab.rolou{background:rgba(11,11,12,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cab .logo img{height:38px;width:auto}
+@media (min-width:720px){ .cab .logo img{height:52px} }
+@media (min-width:1080px){ .cab .logo img{height:64px} }
+.menu{display:none;gap:40px;list-style:none}
+.menu a{font-stretch:var(--condensada);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--cinza-200)}
+.menu a:hover{color:var(--branco)}
+.cab-dir{display:flex;align-items:center;gap:12px}
+.redes{display:flex;gap:10px}
+.redes a{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(250,250,250,.25);border-radius:50%;text-decoration:none;transition:border-color .2s,background .2s}
+.redes a:hover{border-color:var(--branco);background:rgba(250,250,250,.06)}
+.cab .redes,.cab .btn{display:none}
+.cab .btn{min-height:46px;padding:0 20px;font-size:13px}
+.hamb{width:46px;height:46px;display:grid;place-items:center;background:none;border:1px solid rgba(250,250,250,.25);border-radius:2px;color:var(--branco);cursor:pointer}
+.hamb span,.hamb span::before,.hamb span::after{display:block;width:20px;height:2px;background:currentColor;position:relative;transition:transform .25s,background .25s}
+.hamb span::before,.hamb span::after{content:"";position:absolute;left:0}
+.hamb span::before{top:-6px}.hamb span::after{top:6px}
+.aberto .hamb span{background:transparent}
+.aberto .hamb span::before{transform:translateY(6px) rotate(45deg)}
+.aberto .hamb span::after{transform:translateY(-6px) rotate(-45deg)}
+@media (min-width:1080px){
+  .menu{display:flex}
+  .cab .redes,.cab .btn{display:flex}
+  .hamb{display:none}
+}
+
+/* menu do celular */
+.gaveta{position:fixed;inset:var(--topo) 0 0 0;z-index:49;background:var(--preto-900);padding:32px var(--lado) 40px;display:flex;flex-direction:column;gap:32px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;overflow-y:auto}
+.aberto .gaveta{opacity:1;transform:none;visibility:visible}
+.gaveta ul{list-style:none;border-top:1px solid var(--cinza-600)}
+.gaveta li a{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--cinza-600);font-stretch:var(--expandida);font-weight:700;font-size:24px;text-decoration:none}
+.gaveta li a::after{content:"→";color:var(--vermelho-500)}
+.gaveta .redes a{width:52px;height:52px}
+.gaveta .redes .ico{width:22px;height:22px}
+@media (min-width:1080px){ .gaveta{display:none} }
+body.trava{overflow:hidden}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:calc(var(--topo) + 40px) var(--lado) 48px;background:#111 url(img/pista-kawasaki.webp) 62% 40%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.55) 0%,rgba(11,11,12,.15) 28%,rgba(11,11,12,.75) 58%,var(--preto-900) 100%)}
+.hero > div{position:relative;max-width:820px}
+.hero .rotulo{color:var(--cinza-200);margin-bottom:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero .rotulo::before{content:"";width:28px;height:2px;background:var(--vermelho-500)}
+.hero p{max-width:520px;color:var(--cinza-200);margin:20px 0 28px;font-size:17px}
+@media (min-width:720px){
+  .hero{min-height:760px;padding-bottom:88px}
+  .hero::before{background:linear-gradient(90deg,rgba(11,11,12,.92) 0%,rgba(11,11,12,.6) 45%,rgba(11,11,12,.05) 75%),linear-gradient(180deg,rgba(11,11,12,.5) 0%,transparent 25%,transparent 70%,var(--preto-900) 100%)}
+  .hero p{font-size:19px;margin:28px 0 40px}
+}
+@media (min-width:1080px){ .hero{min-height:880px;padding-bottom:96px} }
+
+/* ---------- Faixa de serviços (letreiro) ---------- */
+.faixa{background:var(--vermelho-500);overflow:hidden;border-top:1px solid rgba(0,0,0,.2)}
+.trilho{display:flex;width:max-content;animation:correr 32s linear infinite}
+.trilho ul{display:flex;gap:40px;padding:18px 20px;list-style:none;white-space:nowrap}
+.trilho li{display:inline-flex;align-items:center;gap:12px;font-stretch:var(--condensada);font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.trilho svg{width:18px;height:18px;color:rgba(255,255,255,.6)}
+@keyframes correr{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){ .trilho{animation:none} }
+@media (min-width:720px){ .trilho ul{padding:22px 22px;gap:44px} .trilho li{font-size:17px} }
+
+/* ---------- Números ---------- */
+.numeros{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--cinza-600)}
+.numeros div{padding:28px var(--lado);border-bottom:1px solid var(--cinza-600)}
+.numeros div:nth-child(odd){border-right:1px solid var(--cinza-600)}
+.numeros div:nth-child(n+3){border-bottom:0}
+.numeros strong{display:block;font-stretch:var(--expandida);font-weight:800;font-size:clamp(30px,8vw,48px);line-height:1;letter-spacing:-.02em}
+.numeros strong em{font-style:normal;color:var(--vermelho-500)}
+.numeros span{display:block;margin-top:10px;font-stretch:var(--condensada);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza-400)}
+@media (min-width:1080px){
+  .numeros{grid-template-columns:repeat(4,1fr)}
+  .numeros div{padding:44px 40px;border-bottom:0;border-right:1px solid var(--cinza-600)}
+  .numeros div:first-child{padding-left:var(--lado)}
+  .numeros div:last-child{border-right:0}
+  .numeros span{font-size:13px}
+}
+
+/* ---------- Seções genéricas ---------- */
+.secao{padding:72px var(--lado)}
+@media (min-width:720px){ .secao{padding:104px var(--lado)} }
+@media (min-width:1080px){ .secao{padding:120px var(--lado)} }
+.topo-secao{display:flex;flex-direction:column;gap:24px;margin-bottom:40px}
+.topo-secao .rotulo{margin-bottom:14px}
+.topo-secao p{max-width:440px;margin-top:16px}
+@media (min-width:720px){ .topo-secao{flex-direction:row;justify-content:space-between;align-items:flex-end;margin-bottom:56px} }
+.claro{background:var(--cinza-050);color:var(--preto-900)}
+.claro .topo-secao .rotulo{color:var(--vermelho-600)}
+.claro .topo-secao p{color:var(--cinza-500)}
+.escuro .topo-secao .rotulo{color:var(--vermelho-500)}
+.escuro .topo-secao p{color:var(--cinza-400)}
+
+/* ---------- Serviços ---------- */
+.lista{display:grid;grid-template-columns:1fr;border-top:2px solid var(--preto-900)}
+.item{padding:26px 0 28px;border-bottom:1px solid var(--cinza-200);display:grid;grid-template-columns:44px 1fr;column-gap:8px}
+.item .n{font-stretch:var(--condensada);font-weight:700;font-size:14px;letter-spacing:.14em;color:var(--vermelho-600);padding-top:5px}
+.item h3{font-stretch:var(--expandida);font-weight:700;font-size:21px;line-height:1.2}
+.item p{grid-column:2;color:var(--cinza-500);font-size:15px;margin-top:6px}
+@media (min-width:720px){
+  .lista{grid-template-columns:1fr 1fr}
+  .item{display:block;padding:32px 32px 36px}
+  .item:nth-child(odd){padding-left:0}
+  .item:nth-child(even){border-left:1px solid var(--cinza-200)}
+  .item h3{font-size:23px;margin:14px 0 8px}
+}
+@media (min-width:1080px){
+  .lista{grid-template-columns:repeat(3,1fr)}
+  .item,.item:nth-child(odd){padding:36px 36px 40px;border-left:1px solid var(--cinza-200)}
+  .item:nth-child(3n+1){padding-left:0;border-left:0}
+}
+
+/* marcas */
+.marcas{margin-top:48px;padding-top:36px;border-top:1px solid var(--cinza-200)}
+.marcas > .rotulo{color:var(--preto-900);margin-bottom:24px}
+.logos{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;justify-items:center;gap:28px 16px}
+.logos img{opacity:.55;max-width:100%;object-fit:contain}
+.logos .sq{height:44px}.logos .wd{height:22px}.logos .tr{height:34px}.logos .ktm{height:56px;width:80px}
+.logos span{font-stretch:var(--condensada);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza-500);line-height:1.5;text-align:center}
+@media (min-width:720px){ .logos{grid-template-columns:repeat(5,1fr)} }
+@media (min-width:1080px){
+  .logos{display:flex;justify-content:space-between}
+  .logos .sq{height:50px}.logos .wd{height:24px}.logos .tr{height:40px}.logos .ktm{height:80px;width:96px}
+  .logos span{text-align:left;border-left:1px solid var(--cinza-200);padding-left:28px}
+}
+
+/* ---------- O mecânico ---------- */
+.piloto{display:grid;grid-template-columns:1fr;background:var(--preto-900)}
+.piloto .foto{min-height:380px;background:#1C1D20 url(img/pista-honda.webp) center/cover}
+.piloto .txt{padding:56px var(--lado) 72px}
+.piloto .rotulo{color:var(--vermelho-500);margin-bottom:18px}
+.piloto p{color:var(--cinza-400);margin:22px 0 8px;max-width:480px;font-size:17px}
+.fatos{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--cinza-600);margin:24px 0 36px;max-width:520px}
+.fatos div{padding:18px 0;border-bottom:1px solid var(--cinza-600)}
+.fatos div:nth-child(odd){padding-right:16px}
+.fatos b{display:block;font-stretch:var(--expandida);font-weight:700;font-size:16px;line-height:1.3}
+.fatos span{font-size:14px;color:var(--cinza-400)}
+@media (min-width:900px){
+  .piloto{grid-template-columns:1fr 1fr;min-height:720px}
+  .piloto .foto{min-height:auto}
+  .piloto .txt{padding:100px var(--lado) 100px 72px;display:flex;flex-direction:column;justify-content:center}
+  .fatos b{font-size:18px}
+}
+
+/* ---------- Galeria ---------- */
+.galeria{border-top:1px solid var(--cinza-600)}
+.fotos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--lado) * -1);padding:0 var(--lado) 8px;scrollbar-width:none}
+.fotos::-webkit-scrollbar{display:none}
+.fotos figure{flex:0 0 78%;aspect-ratio:4/5;position:relative;scroll-snap-align:start;background:#1C1D20}
+.fotos img{width:100%;height:100%;object-fit:cover}
+.fotos figcaption{position:absolute;left:14px;bottom:14px;font-stretch:var(--condensada);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:rgba(11,11,12,.8);padding:6px 10px}
+.dica{margin-top:14px;color:var(--cinza-400);font-size:13px}
+@media (min-width:720px){
+  .fotos{display:grid;grid-template-columns:1.4fr 1fr 1fr;margin:0;padding:0;overflow:visible;height:520px}
+  .fotos figure{aspect-ratio:auto}
+  .dica{display:none}
+}
+
+/* ---------- Avaliações ---------- */
+.avaliacoes{background:var(--preto-800);border-top:1px solid var(--cinza-600)}
+.nota{display:flex;align-items:center;gap:16px}
+.nota strong{font-stretch:var(--expandida);font-weight:800;font-size:64px;line-height:1}
+.nota div{color:var(--cinza-400);font-size:14px;line-height:1.4}
+.nota b{display:block;color:var(--vermelho-500);letter-spacing:.2em;font-size:18px}
+.cards{display:grid;grid-template-columns:1fr;border-top:1px solid var(--cinza-600)}
+.card{padding:32px 0;border-bottom:1px solid var(--cinza-600)}
+.card:last-child{border-bottom:0}
+.estrelas{color:var(--vermelho-500);letter-spacing:.2em}
+.card q{display:block;font-stretch:var(--expandida);font-weight:700;font-size:21px;line-height:1.3;margin:14px 0 18px;quotes:"“" "”"}
+.card cite{font-style:normal;font-size:14px;color:var(--cinza-400)}
+.card.mais q{color:var(--cinza-400)}
+@media (min-width:900px){
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .card{padding:40px 40px 0 0;border-bottom:0}
+  .card + .card{padding-left:40px;border-left:1px solid var(--cinza-600)}
+  .card q{font-size:23px}
+}
+
+/* ---------- Localização ---------- */
+.local{display:grid;grid-template-columns:1fr}
+.local .rotulo.sobre{color:var(--vermelho-600);margin-bottom:14px}
+.info{margin-top:32px;border-top:2px solid var(--preto-900)}
+.info > div{display:grid;grid-template-columns:1fr;gap:4px;padding:18px 0;border-bottom:1px solid var(--cinza-200)}
+.info .rotulo{color:var(--cinza-500);font-size:12px}
+.info p,.info a{font-size:17px;font-weight:500;text-decoration:none}
+.info .linha-ico{display:inline-flex;align-items:center;gap:10px}
+.info .redes-txt{display:flex;flex-wrap:wrap;gap:8px 24px}
+.local .acoes{margin-top:32px}
+.mapa{position:relative;min-height:360px;background:var(--cinza-200)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05)}
+.fachada{min-height:280px;background:#ccc url(img/fachada.webp) center/cover}
+@media (min-width:720px){ .info > div{grid-template-columns:150px 1fr;gap:16px;padding:22px 0} .info .rotulo{padding-top:4px} }
+@media (min-width:1080px){
+  .local{grid-template-columns:1fr 1fr}
+  .local .txt{grid-row:span 2}
+  .mapa{min-height:420px}
+  .fachada{min-height:340px}
+}
+
+/* ---------- Chamada final ---------- */
+.cta{padding:96px var(--lado);text-align:center;background:var(--vermelho-500);position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-60px;top:0;bottom:0;width:180px;background:repeating-conic-gradient(rgba(0,0,0,.14) 0 25%,transparent 0 50%) 0 0/32px 32px;transform:skewX(-14deg);pointer-events:none}
+.cta > *{position:relative;z-index:1}
+.cta .rotulo{color:rgba(255,255,255,.85);margin-bottom:18px}
+.cta h2{max-width:1000px;margin:0 auto 36px;color:#fff}
+.cta .btn{background:var(--preto-900);color:#fff;min-height:62px;padding:0 36px;font-size:16px}
+.cta .btn .ico{width:22px;height:22px}
+.cta .btn:hover{background:#000}
+@media (min-width:1080px){ .cta{padding:130px var(--lado)} .cta::after{width:260px;background-size:40px 40px} }
+
+/* ---------- Rodapé ---------- */
+.rodape{padding:48px var(--lado);display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;color:var(--cinza-400);font-size:14px;border-top:1px solid var(--cinza-600)}
+.rodape img{height:34px;width:auto}
+@media (min-width:1080px){ .rodape{flex-direction:row;justify-content:space-between;text-align:left} }
+
+/* ---------- WhatsApp: barra fixa no celular, botão redondo no computador ---------- */
+.barra-cel{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr auto auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,12,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--cinza-600);transform:translateY(110%);transition:transform .3s}
+.barra-cel.visivel{transform:none}
+.barra-cel .btn{min-height:50px;padding:0 16px;font-size:14px}
+.barra-cel .quad{width:50px;padding:0;border-color:var(--cinza-600);color:var(--branco)}
+.barra-cel .quad svg{width:20px;height:20px}
+.wpp{display:none}
+@media (max-width:1079px){ body{--barra:72px} }
+@media (min-width:1080px){
+  .barra-cel{display:none}
+  .wpp{position:fixed;right:28px;bottom:28px;z-index:40;width:64px;height:64px;border-radius:50%;background:var(--vermelho-500);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .2s,background .2s}
+  .wpp:hover{transform:scale(1.06);background:var(--vermelho-600)}
+  .wpp .ico{width:30px;height:30px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Cabeçalho ===== -->
+<header class="cab" id="cab">
+  <a class="logo" href="#inicio" aria-label="Sarrafo Motos, voltar ao início"><img src="img/logo-sarrafo.png" alt="Sarrafo Motos" width="1481" height="248"></a>
+  <nav aria-label="Principal">
+    <ul class="menu">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#mecanico">O piloto</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <div class="cab-dir">
+    <div class="redes">
+      <a href="https://www.instagram.com/sarrafomotos/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ico ico-ig"></i></a>
+      <a href="https://www.facebook.com/sarrafo.motos/" target="_blank" rel="noopener" aria-label="Facebook"><i class="ico ico-fb"></i></a>
+    </div>
+    <a class="btn btn-pri js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Orçamento</a>
+    <button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta"><span></span></button>
+  </div>
+</header>
+
+<div class="gaveta" id="gaveta">
+  <ul>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#mecanico">O piloto</a></li>
+    <li><a href="#galeria">Na oficina</a></li>
+    <li><a href="#avaliacoes">Avaliações</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="btn btn-pri js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Chamar no WhatsApp</a>
+  <div class="redes">
+    <a href="https://www.instagram.com/sarrafomotos/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ico ico-ig"></i></a>
+    <a href="https://www.facebook.com/sarrafo.motos/" target="_blank" rel="noopener" aria-label="Facebook"><i class="ico ico-fb"></i></a>
+    <a class="js-wpp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ico ico-wa"></i></a>
+  </div>
+</div>
+
+<main>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="inicio">
+  <div>
+    <div class="rotulo">Oficina de motos · Gravataí · RS · Desde 2004</div>
+    <h1 class="display t1">Cuidado que te leva <span class="vermelho">mais longe.</span></h1>
+    <p>Mecânica de motos de 50 a 1300cc e quadriciclos, feita por quem vive moto dentro e fora da oficina.</p>
+    <div class="acoes">
+      <a class="btn btn-pri js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Chamar no WhatsApp</a>
+      <a class="btn btn-sec" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Letreiro de serviços ===== -->
+<div class="faixa" aria-label="Serviços">
+  <div class="trilho" id="trilho">
+    <ul>
+      <li>Revisão</li><li>Troca de óleo</li><li>Freios</li><li>Elétrica</li><li>Suspensão</li><li>Reparos gerais</li><li>Motor</li><li>Transmissão</li><li>Quadriciclos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== Números ===== -->
+<section class="numeros" aria-label="A oficina em números">
+  <div><strong>22<em>+</em></strong><span>Anos de oficina</span></div>
+  <div><strong>4,8<em>★</em></strong><span>54 avaliações no Google</span></div>
+  <div><strong>1300<em>cc</em></strong><span>De 50 a 1300cc e quadris</span></div>
+  <div><strong>Todas</strong><span>As marcas</span></div>
+</section>
+
+<!-- ===== Serviços ===== -->
+<section class="secao claro" id="servicos">
+  <div class="topo-secao">
+    <div>
+      <div class="rotulo">Serviços</div>
+      <h2 class="display t2">O que a gente faz.</h2>
+      <p>Da 50cc do dia a dia à esportiva de 1300cc, com o mesmo cuidado.</p>
+    </div>
+    <a class="btn btn-esc js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Pedir orçamento</a>
+  </div>
+  <div class="lista">
+    <div class="item"><div class="n">01</div><h3>Revisão</h3><p>Completa, por quilometragem, seguindo o manual da sua moto.</p></div>
+    <div class="item"><div class="n">02</div><h3>Troca de óleo</h3><p>Óleo e filtro certos para o seu motor, na hora.</p></div>
+    <div class="item"><div class="n">03</div><h3>Freios</h3><p>Pastilhas, discos, fluido e sangria do sistema.</p></div>
+    <div class="item"><div class="n">04</div><h3>Elétrica</h3><p>Diagnóstico de falhas, bateria, carga e partida.</p></div>
+    <div class="item"><div class="n">05</div><h3>Suspensão</h3><p>Bengalas, retentores, óleo e amortecedor traseiro.</p></div>
+    <div class="item"><div class="n">06</div><h3>Reparos gerais</h3><p>Motor, transmissão e tudo que a moto precisar.</p></div>
+  </div>
+  <div class="marcas">
+    <div class="rotulo">Atendemos todas as marcas</div>
+    <div class="logos">
+      <img class="sq" src="img/icones/honda-asa.png" alt="Honda" loading="lazy">
+      <img class="sq" src="img/icones/yamahamotorcorporation.svg" alt="Yamaha" loading="lazy">
+      <img class="wd" src="img/icones/kawasaki.png" alt="Kawasaki" loading="lazy">
+      <img class="sq" src="img/icones/suzuki.svg" alt="Suzuki" loading="lazy">
+      <img class="sq" src="img/icones/bmw.svg" alt="BMW" loading="lazy">
+      <img class="sq" src="img/icones/ducati.svg" alt="Ducati" loading="lazy">
+      <img class="ktm" src="img/icones/ktm.svg" alt="KTM" loading="lazy">
+      <img class="wd tr" src="img/icones/triumph.png" alt="Triumph" loading="lazy">
+      <span>e todas<br>as outras</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== O mecânico ===== -->
+<section class="piloto" id="mecanico">
+  <div class="foto" role="img" aria-label="Sarrafo pilotando uma Honda na pista"></div>
+  <div class="txt">
+    <div class="rotulo">O mecânico</div>
+    <h2 class="display t2">Mecânico de oficina. Piloto de manobras.</h2>
+    <p>O Sarrafo é piloto de manobras da equipe Sozerinho Moto Show e, por hobby, anda na pista. Quem conhece a moto no limite sabe exatamente como ela deve estar na sua garagem.</p>
+    <div class="fatos">
+      <div><b>22 anos</b><span>de oficina em Gravataí</span></div>
+      <div><b>Piloto de manobras</b><span>equipe Sozerinho Moto Show</span></div>
+      <div><b>50 a 1300cc</b><span>e quadriciclos</span></div>
+      <div><b>Pista</b><span>track days por hobby</span></div>
+    </div>
+    <div><a class="link-seta" href="https://www.instagram.com/sarrafomotos/" target="_blank" rel="noopener"><i class="ico ico-ig"></i>Acompanhe no Instagram →</a></div>
+  </div>
+</section>
+
+<!-- ===== Galeria ===== -->
+<section class="secao escuro galeria" id="galeria">
+  <div class="topo-secao">
+    <div>
+      <div class="rotulo">Na oficina</div>
+      <h2 class="display t2">Passou por aqui.</h2>
+    </div>
+    <a class="link-seta" href="https://www.instagram.com/sarrafomotos/" target="_blank" rel="noopener"><i class="ico ico-ig"></i>@sarrafomotos →</a>
+  </div>
+  <div class="fotos">
+    <figure><img src="img/bmw-s1000rr.webp" alt="BMW S1000RR no elevador da oficina" loading="lazy"><figcaption>BMW S1000RR</figcaption></figure>
+    <figure><img src="img/yamaha-xj6.webp" alt="Yamaha XJ6 na oficina" loading="lazy"><figcaption>Yamaha XJ6</figcaption></figure>
+    <figure><img src="img/honda-cg.webp" alt="Honda CG na oficina" loading="lazy"><figcaption>Honda CG</figcaption></figure>
+  </div>
+  <p class="dica">Arraste para o lado →</p>
+</section>
+
+<!-- ===== Avaliações ===== -->
+<section class="secao escuro avaliacoes" id="avaliacoes">
+  <div class="topo-secao">
+    <div>
+      <div class="rotulo">Avaliações</div>
+      <h2 class="display t2">Quem confia, indica.</h2>
+    </div>
+    <div class="nota"><strong>4,8</strong><div><b>★★★★★</b>54 avaliações no Google</div></div>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="estrelas">★★★★★</div><q>Super indico! Trabalho exemplar e preço justo.</q><cite>Taffarel Silveira · Google</cite></div>
+    <div class="card"><div class="estrelas">★★★★★</div><q>Melhor oficina de motos que tem em Gravataí. Profissional em motos.</q><cite>Alexgomes Gomes · Google</cite></div>
+    <div class="card mais"><q>Mais 52 avaliações esperando por você no Google.</q><a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Sarrafo+Motos+Gravata%C3%AD" target="_blank" rel="noopener">Ver todas →</a></div>
+  </div>
+</section>
+
+<!-- ===== Localização ===== -->
+<section class="local claro" id="contato">
+  <div class="txt secao">
+    <div class="rotulo sobre">Onde estamos</div>
+    <h2 class="display t2">Vem tomar um chimarrão com a gente.</h2>
+    <div class="info">
+      <div><span class="rotulo">Endereço</span><p>R. Coelho de Souza, 637<br>Monte Belo · Gravataí · RS</p></div>
+      <div><span class="rotulo">Horário</span><p>Segunda a sexta · 8h30 às 18h30</p></div>
+      <div><span class="rotulo">WhatsApp</span><a class="linha-ico js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>(51) 99526-2950</a></div>
+      <div><span class="rotulo">Redes</span><div class="redes-txt">
+        <a class="linha-ico" href="https://www.instagram.com/sarrafomotos/" target="_blank" rel="noopener"><i class="ico ico-ig"></i>@sarrafomotos</a>
+        <a class="linha-ico" href="https://www.facebook.com/sarrafo.motos/" target="_blank" rel="noopener"><i class="ico ico-fb"></i>/sarrafo.motos</a>
+      </div></div>
+    </div>
+    <div class="acoes">
+      <a class="btn btn-pri js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Chamar no WhatsApp</a>
+      <a class="btn btn-esc" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Coelho+de+Souza,+637+-+Monte+Belo,+Gravata%C3%AD+-+RS,+94055-270" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+  </div>
+  <div class="mapa">
+    <iframe title="Mapa: Sarrafo Motos, R. Coelho de Souza, 637, Gravataí" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=R.%20Coelho%20de%20Souza%2C%20637%20-%20Monte%20Belo%2C%20Gravata%C3%AD%20-%20RS&amp;z=16&amp;output=embed"></iframe>
+  </div>
+  <div class="fachada" role="img" aria-label="Fachada da oficina Sarrafo Motos"></div>
+</section>
+
+<!-- ===== Chamada final ===== -->
+<section class="cta">
+  <div class="rotulo">Sua moto merece</div>
+  <h2 class="display t1">Bora deixar ela no ponto?</h2>
+  <a class="btn js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Chamar no WhatsApp</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <img src="img/logo-sarrafo.png" alt="Sarrafo Motos" loading="lazy">
+  <div class="redes">
+    <a href="https://www.instagram.com/sarrafomotos/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ico ico-ig"></i></a>
+    <a href="https://www.facebook.com/sarrafo.motos/" target="_blank" rel="noopener" aria-label="Facebook"><i class="ico ico-fb"></i></a>
+    <a class="js-wpp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ico ico-wa"></i></a>
+  </div>
+  <span>© <span id="ano">2026</span> Sarrafo Motos · R. Coelho de Souza, 637 · Gravataí, RS</span>
+</footer>
+
+<!-- Barra fixa (celular) -->
+<div class="barra-cel" id="barra">
+  <a class="btn btn-pri js-wpp" href="#" target="_blank" rel="noopener"><i class="ico ico-wa"></i>WhatsApp</a>
+  <a class="btn quad" href="tel:+5551995262950" aria-label="Ligar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="btn quad" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Coelho+de+Souza,+637+-+Monte+Belo,+Gravata%C3%AD+-+RS,+94055-270" target="_blank" rel="noopener" aria-label="Como chegar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+</div>
+
+<!-- Botão redondo (computador) -->
+<a class="wpp js-wpp" href="#" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><i class="ico ico-wa"></i></a>
+
+<script>
+(function(){
+  /* WhatsApp: um número e uma mensagem para todos os botões */
+  var NUMERO = '5551995262950';
+  var MSG = 'Olá! Vim pelo site da Sarrafo Motos e gostaria de um orçamento.';
+  var url = 'https://wa.me/' + NUMERO + '?text=' + encodeURIComponent(MSG);
+  document.querySelectorAll('.js-wpp').forEach(function(a){ a.href = url; });
+
+  /* Letreiro: duplica a lista para a rolagem não ter emenda */
+  var trilho = document.getElementById('trilho');
+  var ul = trilho.querySelector('ul');
+  var chave = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>';
+  ul.querySelectorAll('li').forEach(function(li){ li.insertAdjacentHTML('afterbegin', chave); });
+  var copia = ul.cloneNode(true); copia.setAttribute('aria-hidden','true');
+  trilho.appendChild(copia);
+
+  /* Menu do celular */
+  var hamb = document.getElementById('hamb');
+  function fechar(){ document.body.classList.remove('aberto','trava'); hamb.setAttribute('aria-expanded','false'); hamb.setAttribute('aria-label','Abrir menu'); }
+  hamb.addEventListener('click', function(){
+    var abrir = !document.body.classList.contains('aberto');
+    document.body.classList.toggle('aberto', abrir);
+    document.body.classList.toggle('trava', abrir);
+    hamb.setAttribute('aria-expanded', abrir);
+    hamb.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu');
+  });
+  document.querySelectorAll('#gaveta a').forEach(function(a){ a.addEventListener('click', fechar); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') fechar(); });
+
+  /* Cabeçalho com fundo e barra do celular aparecem depois de rolar */
+  var cab = document.getElementById('cab'), barra = document.getElementById('barra');
+  function aoRolar(){
+    var y = window.scrollY;
+    cab.classList.toggle('rolou', y > 40);
+    barra.classList.toggle('visivel', y > window.innerHeight * 0.6);
+  }
+  window.addEventListener('scroll', aoRolar, {passive:true}); aoRolar();
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
